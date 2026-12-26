@@ -1,0 +1,51 @@
+{
+  "name": "parrot",
+  "version": "1.0.0",
+  "description": "Small FSCSS line-art parrot with a controllable mouth and talking animation",
+  "extension": "fscss",
+  "fscss_version": ">=1.2.7",
+  "blocked_methods": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Figsh/parrot.fscss"
+  },
+  "bugs": {
+    "url": "https://github.com/Figsh/parrot.fscss/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "",
+      "helpers": [
+        "parrot-root(root:root)",
+        "parrot-size(size:220px)",
+        "parrot-color(color:#1a1a1a)",
+        "parrot-host(st:.parrot)",
+        "parrot(st:.parrot, open:0)",
+        "parrot-closed(st:.parrot)",
+        "parrot-half(st:.parrot)",
+        "parrot-open(st:.parrot)",
+        "parrot-steps(st:.parrot, idx:5, step:25)",
+        "parrot-talk(st:.parrot, speed:0.45s)",
+        "parrot-pack()"
+      ]
+    },
+    "modules": [
+      "./parrot.fscss"
+    ],
+    "remote": "./parrot.fscss"
+  },
+  "author": {
+    "name": "Figsh"
+  },
+  "keywords": [
+    "fscss",
+    "css",
+    "fscss-based",
+    "css-art",
+    "svg-mask",
+    "parrot",
+    "animation"
+  ],
+  "license": "MIT"
+}
+ 
